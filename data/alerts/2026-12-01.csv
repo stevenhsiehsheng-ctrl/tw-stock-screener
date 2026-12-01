@@ -1,0 +1,11 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-01,2355,敬鵬,電子零組件業,TWSE,09:32,71.6,71.6,9.98,56626.0,1.5,1.5,False,6,False,True,96.0,15,True,09:23,33.0,False
+2026-12-01,7717,萊德光電-KY,通信網路業,TPEX,09:32,672.0,672.0,9.98,1091.0,2.2,2.4,False,4,False,False,95.0,3,True,09:10,169.0,False
+2026-12-01,3491,昇達科,通信網路業,TPEX,09:35,1770.0,1725.0,6.15,5548.0,3.7,3.9,False,3,False,False,89.0,3,False,,20.0,False
+2026-12-01,3715,定穎投控,電子零組件業,TWSE,09:41,168.0,163.25,6.7,57552.0,2.6,2.8,False,6,False,False,94.0,15,False,,121.0,False
+2026-12-01,4571,鈞興-KY,電機機械,TWSE,09:41,168.75,164.5,2.49,553.0,2.8,2.9,False,6,False,False,71.0,9,False,,19.0,False
+2026-12-01,2413,環科,電子零組件業,TWSE,09:44,63.45,59.9,0.84,60590.0,3.7,4.0,False,6,False,False,96.0,15,False,,20.0,False
+2026-12-01,6870,騰雲,數位雲端,TPEX,09:44,555.0,552.5,9.41,754.0,2.3,2.4,False,0,False,True,99.0,2,False,,36.0,False
+2026-12-01,6614,資拓宏宇,數位雲端,TWSE,09:47,52.5,52.25,7.51,9865.0,1.9,2.1,False,0,False,False,96.0,2,False,,2.0,False
+2026-12-01,3004,豐達科,鋼鐵工業,TWSE,09:50,135.0,133.75,2.88,996.0,2.2,2.4,False,0,False,False,90.0,20,False,,51.0,False
+2026-12-01,2453,凌群,資訊服務業,TWSE,10:43,64.6,64.85,6.31,6054.0,3.4,3.6,False,0,True,True,91.0,1,False,,31.0,True
