@@ -68,3 +68,4 @@
 {"checked_at": "2026-11-30T13:31:15+0800", "slot": "pm", "trading_day": "2026-11-27", "bad": [], "dispatched": [], "cron": [], "repo_mb": 660.1, "failed_runs": []}
 {"checked_at": "2026-12-01T08:40:45+0800", "slot": "am", "trading_day": "2026-11-30", "bad": ["美股隔夜（費半）", "風險燈（大環境）"], "dispatched": ["us"], "cron": [], "repo_mb": 660.8, "failed_runs": []}
 {"checked_at": "2026-12-01T13:31:26+0800", "slot": "pm", "trading_day": "2026-11-30", "bad": ["三大法人"], "dispatched": [], "cron": [], "repo_mb": 660.8, "failed_runs": []}
+{"checked_at": "2026-12-02T00:40:25+0800", "slot": "am", "trading_day": "2026-12-01", "bad": ["美股隔夜（費半）"], "dispatched": ["us"], "cron": ["盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 00:40 啟動）"], "repo_mb": 691.3, "failed_runs": []}
