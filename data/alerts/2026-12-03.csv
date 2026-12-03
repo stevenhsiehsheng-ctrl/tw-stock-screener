@@ -1,0 +1,4 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-03,2471,資通,資訊服務業,TWSE,09:34,82.2,82.2,9.89,18298.0,1.1,1.7,False,5,False,True,97.0,1,True,09:28,5.0,False
+2026-12-03,6590,普鴻,資訊服務業,TPEX,10:13,99.4,99.1,6.44,1248.0,1.9,3.0,False,4,True,True,97.0,1,False,,25.0,False
+2026-12-03,6140,訊達,資訊服務業,TPEX,10:57,39.83,41.12,7.5,25423.0,2.7,4.2,False,4,True,True,98.0,1,False,,276.0,False
