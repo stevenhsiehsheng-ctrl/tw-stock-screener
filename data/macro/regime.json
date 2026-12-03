@@ -11,20 +11,20 @@
  "dev200_pct_all": 35.5,
  "dev200_since": "1998-04-30",
  "r3": true,
- "sox_date": "2026-12-02",
- "sox_dev200": -12.19,
+ "sox_date": "2026-12-03",
+ "sox_dev200": -8.84,
  "last_dates": {
   "0050.TW": "2026-12-03",
-  "CL=F": "2026-12-02",
-  "DX-Y.NYB": "2026-12-02",
-  "HG=F": "2026-12-02",
-  "TWD=X": "2026-12-02",
-  "^GSPC": "2026-12-02",
-  "^IRX": "2026-12-02",
-  "^SOX": "2026-12-02",
-  "^TNX": "2026-12-02",
+  "CL=F": "2026-12-03",
+  "DX-Y.NYB": "2026-12-03",
+  "HG=F": "2026-12-03",
+  "TWD=X": "2026-12-03",
+  "^GSPC": "2026-12-03",
+  "^IRX": "2026-12-03",
+  "^SOX": "2026-12-03",
+  "^TNX": "2026-12-03",
   "^TWII": "2026-12-03",
-  "^VIX": "2026-12-02"
+  "^VIX": "2026-12-03"
  },
  "sources": {
   "^TWII": {
@@ -39,90 +39,52 @@
   },
   "^SOX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "^GSPC": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "^VIX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "^TNX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "^IRX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "DX-Y.NYB": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "TWD=X": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "HG=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   },
   "CL=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-02",
+   "yahoo_last": "2026-12-03",
    "carried_days": 0
   }
  },
- "stale": [
-  {
-   "sym": "^SOX",
-   "last": "2026-12-02",
-   "ref": "2026-12-03",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^GSPC",
-   "last": "2026-12-02",
-   "ref": "2026-12-03",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^VIX",
-   "last": "2026-12-02",
-   "ref": "2026-12-03",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^TNX",
-   "last": "2026-12-02",
-   "ref": "2026-12-03",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^IRX",
-   "last": "2026-12-02",
-   "ref": "2026-12-03",
-   "lag": 1,
-   "reason": "behind"
-  }
- ],
- "stale_core": [
-  "^SOX"
- ],
+ "stale": [],
+ "stale_core": [],
  "changed": false,
  "prev_light": "red"
 }
