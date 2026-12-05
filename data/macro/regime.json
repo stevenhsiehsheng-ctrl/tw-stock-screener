@@ -11,20 +11,20 @@
  "dev200_pct_all": 27.6,
  "dev200_since": "1998-04-30",
  "r3": true,
- "sox_date": "2026-12-03",
- "sox_dev200": -8.84,
+ "sox_date": "2026-12-04",
+ "sox_dev200": -14.72,
  "last_dates": {
   "0050.TW": "2026-12-04",
-  "CL=F": "2026-12-03",
-  "DX-Y.NYB": "2026-12-03",
-  "HG=F": "2026-12-03",
-  "TWD=X": "2026-12-03",
-  "^GSPC": "2026-12-03",
-  "^IRX": "2026-12-03",
-  "^SOX": "2026-12-03",
-  "^TNX": "2026-12-03",
+  "CL=F": "2026-12-04",
+  "DX-Y.NYB": "2026-12-04",
+  "HG=F": "2026-12-04",
+  "TWD=X": "2026-12-04",
+  "^GSPC": "2026-12-04",
+  "^IRX": "2026-12-04",
+  "^SOX": "2026-12-04",
+  "^TNX": "2026-12-04",
   "^TWII": "2026-12-04",
-  "^VIX": "2026-12-03"
+  "^VIX": "2026-12-04"
  },
  "sources": {
   "^TWII": {
@@ -33,53 +33,53 @@
    "carried_days": 0
   },
   "0050.TW": {
+   "source": "carried",
+   "yahoo_last": "2026-12-03",
+   "carried_days": 1
+  },
+  "^SOX": {
    "source": "yahoo",
    "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
-  "^SOX": {
-   "source": "yahoo",
-   "yahoo_last": "2026-12-03",
-   "carried_days": 0
-  },
   "^GSPC": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
   "^VIX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
   "^TNX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
   "^IRX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
   "DX-Y.NYB": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
   "TWD=X": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
   "HG=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   },
   "CL=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-03",
+   "yahoo_last": "2026-12-04",
    "carried_days": 0
   }
  },
