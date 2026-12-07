@@ -1,16 +1,16 @@
 {
  "rev_month": "2026-11",
  "batch_date": "2026-12-14",
- "asof": "2026-12-04",
+ "asof": "2026-12-07",
  "exact": false,
  "next_day": false,
  "deadline": "2026-12-10",
  "settled": false,
  "cal_approx": false,
- "n": 30,
- "n_pool": 14,
+ "n": 60,
+ "n_pool": 37,
  "pick6": [],
  "cov_ok": false,
- "n_twse": 71,
- "n_tpex": 62
+ "n_twse": 178,
+ "n_tpex": 140
 }
