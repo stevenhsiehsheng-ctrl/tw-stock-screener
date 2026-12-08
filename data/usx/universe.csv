@@ -13,7 +13,6 @@ ADP,Automatic Data Processing,,Industrials,Human Resource & Employment Services,
 ADSK,Autodesk,,Information Technology,Application Software,SP500
 AEE,Ameren,,Utilities,Multi-Utilities,SP500
 AEP,American Electric Power,,Utilities,Electric Utilities,SP500
-AES,AES Corporation,,Utilities,Independent Power Producers & Energy Traders,SP500
 AFL,Aflac,,Financials,Life & Health Insurance,SP500
 AIG,American International Group,,Financials,Multi-line Insurance,SP500
 AIZ,Assurant,,Financials,Multi-line Insurance,SP500
@@ -409,6 +408,7 @@ REG,Regency Centers,,Real Estate,Retail REITs,SP500
 REGN,Regeneron Pharmaceuticals,,Health Care,Biotechnology,SP500
 RF,Regions Financial Corporation,,Financials,Regional Banks,SP500
 RJF,Raymond James Financial,,Financials,Investment Banking & Brokerage,SP500
+RKT,Rocket Companies,,Financials,Commercial & Residential Mortgage Finance,SP500
 RL,Ralph Lauren Corporation,,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",SP500
 RMD,ResMed,,Health Care,Health Care Equipment,SP500
 ROK,Rockwell Automation,,Industrials,Electrical Components & Equipment,SP500
@@ -433,6 +433,7 @@ SLB,Schlumberger,,Energy,Oil & Gas Equipment & Services,SP500
 SLV,白銀 ETF,白銀 ETF,ETF,,ETF
 SMCI,Supermicro,美超微,Information Technology,"Technology Hardware, Storage & Peripherals",SP500
 SMH,半導體 ETF（VanEck）,半導體 ETF（VanEck）,ETF,,ETF
+SN,SharkNinja,,Consumer Discretionary,Household Appliances,SP500
 SNA,Snap-on,,Industrials,Industrial Machinery & Supplies & Components,SP500
 SNDK,Sandisk,,Information Technology,"Technology Hardware, Storage & Peripherals",SP500
 SNPS,Synopsys,新思,Information Technology,Application Software,SP500
@@ -459,7 +460,6 @@ SYY,Sysco,,Consumer Staples,Food Distributors,SP500
 T,AT&T,AT&T,Communication Services,Integrated Telecommunication Services,SP500
 TDG,TransDigm Group,,Industrials,Aerospace & Defense,SP500
 TDY,Teledyne Technologies,,Information Technology,Electronic Equipment & Instruments,SP500
-TECH,Bio-Techne,,Health Care,Life Sciences Tools & Services,SP500
 TEL,TE Connectivity,,Information Technology,Electronic Manufacturing Services,SP500
 TER,Teradyne,,Information Technology,Semiconductor Materials & Equipment,SP500
 TFC,Truist Financial,,Financials,Diversified Banks,SP500
