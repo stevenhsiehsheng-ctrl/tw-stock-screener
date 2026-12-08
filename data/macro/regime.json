@@ -28,9 +28,9 @@
  },
  "sources": {
   "^TWII": {
-   "source": "yahoo",
-   "yahoo_last": "2026-12-08",
-   "carried_days": 0
+   "source": "carried",
+   "yahoo_last": "2026-12-07",
+   "carried_days": 1
   },
   "0050.TW": {
    "source": "yahoo",
