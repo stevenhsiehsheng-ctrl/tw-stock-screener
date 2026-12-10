@@ -28,14 +28,14 @@
  },
  "sources": {
   "^TWII": {
-   "source": "yahoo",
-   "yahoo_last": "2026-12-10",
-   "carried_days": 0
+   "source": "carried",
+   "yahoo_last": "2026-12-09",
+   "carried_days": 1
   },
   "0050.TW": {
-   "source": "yahoo",
-   "yahoo_last": "2026-12-10",
-   "carried_days": 0
+   "source": "carried",
+   "yahoo_last": "2026-12-09",
+   "carried_days": 1
   },
   "^SOX": {
    "source": "yahoo",
@@ -83,8 +83,46 @@
    "carried_days": 0
   }
  },
- "stale": [],
- "stale_core": [],
+ "stale": [
+  {
+   "sym": "^SOX",
+   "last": "2026-12-09",
+   "ref": "2026-12-10",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^GSPC",
+   "last": "2026-12-09",
+   "ref": "2026-12-10",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^VIX",
+   "last": "2026-12-09",
+   "ref": "2026-12-10",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^TNX",
+   "last": "2026-12-09",
+   "ref": "2026-12-10",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^IRX",
+   "last": "2026-12-09",
+   "ref": "2026-12-10",
+   "lag": 1,
+   "reason": "behind"
+  }
+ ],
+ "stale_core": [
+  "^SOX"
+ ],
  "changed": false,
  "prev_light": "red"
 }
