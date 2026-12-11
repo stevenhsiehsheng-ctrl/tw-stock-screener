@@ -1,16 +1,23 @@
 {
  "rev_month": "2026-11",
  "batch_date": "2026-12-14",
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "exact": false,
- "next_day": false,
+ "next_day": true,
  "deadline": "2026-12-10",
  "settled": false,
  "cal_approx": false,
- "n": 204,
- "n_pool": 111,
- "pick6": [],
- "cov_ok": false,
- "n_twse": 858,
- "n_tpex": 723
+ "n": 235,
+ "n_pool": 124,
+ "pick6": [
+  "6834",
+  "3680",
+  "4906",
+  "4542",
+  "3563",
+  "6830"
+ ],
+ "cov_ok": true,
+ "n_twse": 982,
+ "n_tpex": 862
 }
