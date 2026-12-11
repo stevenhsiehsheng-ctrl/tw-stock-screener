@@ -1,128 +1,90 @@
 {
- "date": "2026-12-10",
- "close": 38880.12,
+ "date": "2026-12-11",
+ "close": 36814.39,
  "light": "red",
  "light_since": "2026-11-03",
  "r2": true,
- "dd52": -21.96,
+ "dd52": -26.11,
  "r1": true,
- "dev200": -7.57,
- "dev200_pct20y": 12.7,
- "dev200_pct_all": 18.0,
+ "dev200": -12.52,
+ "dev200_pct20y": 6.9,
+ "dev200_pct_all": 10.5,
  "dev200_since": "1998-04-30",
  "r3": true,
- "sox_date": "2026-12-09",
- "sox_dev200": -16.03,
+ "sox_date": "2026-12-10",
+ "sox_dev200": -19.98,
  "last_dates": {
-  "0050.TW": "2026-12-10",
-  "CL=F": "2026-12-09",
-  "DX-Y.NYB": "2026-12-09",
-  "HG=F": "2026-12-09",
-  "TWD=X": "2026-12-09",
-  "^GSPC": "2026-12-09",
-  "^IRX": "2026-12-09",
-  "^SOX": "2026-12-09",
-  "^TNX": "2026-12-09",
-  "^TWII": "2026-12-10",
-  "^VIX": "2026-12-09"
+  "0050.TW": "2026-12-11",
+  "CL=F": "2026-12-10",
+  "DX-Y.NYB": "2026-12-10",
+  "HG=F": "2026-12-10",
+  "TWD=X": "2026-12-10",
+  "^GSPC": "2026-12-10",
+  "^IRX": "2026-12-10",
+  "^SOX": "2026-12-10",
+  "^TNX": "2026-12-10",
+  "^TWII": "2026-12-11",
+  "^VIX": "2026-12-10"
  },
  "sources": {
   "^TWII": {
-   "source": "carried",
-   "yahoo_last": "2026-12-09",
-   "carried_days": 1
+   "source": "yahoo",
+   "yahoo_last": "2026-12-11",
+   "carried_days": 0
   },
   "0050.TW": {
-   "source": "carried",
-   "yahoo_last": "2026-12-09",
-   "carried_days": 1
+   "source": "yahoo",
+   "yahoo_last": "2026-12-11",
+   "carried_days": 0
   },
   "^SOX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "^GSPC": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "^VIX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "^TNX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "^IRX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "DX-Y.NYB": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "TWD=X": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "HG=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   },
   "CL=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-09",
+   "yahoo_last": "2026-12-10",
    "carried_days": 0
   }
  },
- "stale": [
-  {
-   "sym": "^SOX",
-   "last": "2026-12-09",
-   "ref": "2026-12-10",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^GSPC",
-   "last": "2026-12-09",
-   "ref": "2026-12-10",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^VIX",
-   "last": "2026-12-09",
-   "ref": "2026-12-10",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^TNX",
-   "last": "2026-12-09",
-   "ref": "2026-12-10",
-   "lag": 1,
-   "reason": "behind"
-  },
-  {
-   "sym": "^IRX",
-   "last": "2026-12-09",
-   "ref": "2026-12-10",
-   "lag": 1,
-   "reason": "behind"
-  }
- ],
- "stale_core": [
-  "^SOX"
- ],
+ "stale": [],
+ "stale_core": [],
  "changed": false,
  "prev_light": "red"
 }
