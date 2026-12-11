@@ -1,10 +1,11 @@
 {
  "date": "2026-12-11",
  "slots": [
-  "am"
+  "am",
+  "pm"
  ],
- "checked_at": "2026-12-11T01:02:47+0800",
- "slot": "am",
+ "checked_at": "2026-12-11T13:31:08+0800",
+ "slot": "pm",
  "trading_day": "2026-12-10",
  "source": "origin/main",
  "calendar": "twse",
@@ -68,9 +69,9 @@
   },
   {
    "name": "美股隔夜（費半）",
-   "have": "2026-12-09",
+   "have": "2026-12-10",
    "want": "2026-12-10",
-   "ok": false,
+   "ok": true,
    "fix": "us"
   },
   {
@@ -79,16 +80,21 @@
    "want": "2026-12-10",
    "ok": true,
    "fix": "us"
+  },
+  {
+   "name": "盤中監控（今天）",
+   "have": "2026-12-11 13:24",
+   "want": "2026-12-11 13:00 後",
+   "ok": true,
+   "fix": null
   }
  ],
- "bad": [
-  "美股隔夜（費半）"
- ],
+ "bad": [],
  "failed_runs": [],
- "dispatched": [
+ "dispatched": [],
+ "dispatched_am": [
   "us"
  ],
- "dispatched_am": [],
  "cron": [
   "盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 01:02 啟動）"
  ],

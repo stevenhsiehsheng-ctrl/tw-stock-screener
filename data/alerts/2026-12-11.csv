@@ -1,0 +1,6 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-11,1799,易威,生技醫療業,TPEX,09:32,31.18,31.45,7.71,3188.0,6.2,6.6,False,4,True,False,75.0,4,False,,128.0,True
+2026-12-11,7765,中華資安,數位雲端,TWSE,10:05,449.25,410.0,-4.98,23442.0,2.1,2.2,False,0,False,True,98.0,1,False,,32.0,False
+2026-12-11,6150,撼訊,電腦及週邊設備業,TPEX,10:15,89.6,86.7,1.76,17730.0,4.7,5.0,False,1,False,True,96.0,24,False,,26.0,False
+2026-12-11,6752,叡揚,資訊服務業,TPEX,10:47,117.25,114.0,5.07,1297.0,2.7,2.8,False,1,False,False,90.0,3,False,,0.0,False
+2026-12-11,6183,關貿,資訊服務業,TWSE,13:01,99.7,99.7,9.92,869.0,16.9,17.8,False,0,True,False,,3,True,13:18,7.0,True
