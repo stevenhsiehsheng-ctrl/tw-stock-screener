@@ -1,20 +1,20 @@
 {
- "date": "2026-12-11",
- "close": 36814.39,
+ "date": "2026-12-14",
+ "close": 37028.17,
  "light": "red",
  "light_since": "2026-11-03",
  "r2": true,
- "dd52": -26.11,
+ "dd52": -25.68,
  "r1": true,
- "dev200": -12.52,
- "dev200_pct20y": 6.9,
- "dev200_pct_all": 10.5,
+ "dev200": -12.04,
+ "dev200_pct20y": 7.3,
+ "dev200_pct_all": 11.1,
  "dev200_since": "1998-04-30",
  "r3": true,
  "sox_date": "2026-12-11",
  "sox_dev200": -16.63,
  "last_dates": {
-  "0050.TW": "2026-12-11",
+  "0050.TW": "2026-12-14",
   "CL=F": "2026-12-11",
   "DX-Y.NYB": "2026-12-11",
   "HG=F": "2026-12-11",
@@ -23,19 +23,19 @@
   "^IRX": "2026-12-11",
   "^SOX": "2026-12-11",
   "^TNX": "2026-12-11",
-  "^TWII": "2026-12-11",
+  "^TWII": "2026-12-14",
   "^VIX": "2026-12-11"
  },
  "sources": {
   "^TWII": {
-   "source": "yahoo",
+   "source": "carried",
    "yahoo_last": "2026-12-11",
-   "carried_days": 0
+   "carried_days": 1
   },
   "0050.TW": {
-   "source": "yahoo",
+   "source": "carried",
    "yahoo_last": "2026-12-11",
-   "carried_days": 0
+   "carried_days": 1
   },
   "^SOX": {
    "source": "yahoo",
@@ -83,8 +83,46 @@
    "carried_days": 0
   }
  },
- "stale": [],
- "stale_core": [],
+ "stale": [
+  {
+   "sym": "^SOX",
+   "last": "2026-12-11",
+   "ref": "2026-12-14",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^GSPC",
+   "last": "2026-12-11",
+   "ref": "2026-12-14",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^VIX",
+   "last": "2026-12-11",
+   "ref": "2026-12-14",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^TNX",
+   "last": "2026-12-11",
+   "ref": "2026-12-14",
+   "lag": 1,
+   "reason": "behind"
+  },
+  {
+   "sym": "^IRX",
+   "last": "2026-12-11",
+   "ref": "2026-12-14",
+   "lag": 1,
+   "reason": "behind"
+  }
+ ],
+ "stale_core": [
+  "^SOX"
+ ],
  "changed": false,
  "prev_light": "red"
 }
