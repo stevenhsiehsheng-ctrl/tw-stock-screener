@@ -1,9 +1,9 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-14",
  "slots": [
   "am"
  ],
- "checked_at": "2026-12-12T00:18:23+0800",
+ "checked_at": "2026-12-14T08:40:52+0800",
  "slot": "am",
  "trading_day": "2026-12-11",
  "source": "origin/main",
@@ -68,9 +68,9 @@
   },
   {
    "name": "美股隔夜（費半）",
-   "have": "2026-12-10",
+   "have": "2026-12-11",
    "want": "2026-12-11",
-   "ok": false,
+   "ok": true,
    "fix": "us"
   },
   {
@@ -81,17 +81,11 @@
    "fix": "us"
   }
  ],
- "bad": [
-  "美股隔夜（費半）"
- ],
+ "bad": [],
  "failed_runs": [],
- "dispatched": [
-  "us"
- ],
+ "dispatched": [],
  "dispatched_am": [],
- "cron": [
-  "盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 00:18 啟動）"
- ],
- "repo_mb": 653.8,
+ "cron": [],
+ "repo_mb": 685.2,
  "told": []
 }
