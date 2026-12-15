@@ -1,0 +1,12 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-15,5203,訊連,資訊服務業,TWSE,09:35,66.5,65.85,4.69,6265.0,4.2,4.4,False,5,False,False,90.0,3,False,,-17.0,True
+2026-12-15,6221,晉泰,資訊服務業,TPEX,09:35,49.98,50.1,9.99,8611.0,1.6,1.7,False,6,False,True,98.0,3,True,09:47,183.0,False
+2026-12-15,6241,鑫永洋,通信網路業,TPEX,09:35,21.0,21.0,9.95,787.0,7.1,7.6,False,4,True,False,,13,True,09:05,84.0,False
+2026-12-15,7767,仁大資訊,資訊服務業,TPEX,09:35,78.85,82.9,9.95,9149.0,1.6,1.7,False,6,False,True,98.0,3,True,10:15,146.0,False
+2026-12-15,6183,關貿,資訊服務業,TWSE,09:51,111.5,109.25,1.63,3061.0,4.5,4.7,False,6,False,False,94.0,3,False,,36.0,True
+2026-12-15,6416,瑞祺電通,通信網路業,TWSE,09:51,141.75,143.75,8.08,14900.0,4.6,4.9,False,4,True,True,96.0,13,False,,62.0,True
+2026-12-15,7823,奧義賽博-KY創,數位雲端,TWSE,09:54,96.8,99.4,9.96,1925.0,3.3,3.5,False,2,True,,92.0,1,True,13:23,7.0,True
+2026-12-15,6614,資拓宏宇,數位雲端,TWSE,10:19,67.5,67.5,9.93,17431.0,2.3,2.4,False,3,False,False,97.0,1,True,10:19,190.0,False
+2026-12-15,7714,創泓科技,數位雲端,TPEX,10:19,219.75,211.25,0.12,5987.0,2.2,2.3,False,3,False,True,97.0,1,False,,64.0,False
+2026-12-15,8272,全景軟體,資訊服務業,TPEX,10:19,143.75,128.5,-6.88,3440.0,2.6,2.8,False,6,False,True,98.0,3,False,,-3.0,False
+2026-12-15,6423,億而得,半導體業,TPEX,12:59,107.75,106.25,5.2,2466.0,5.5,5.8,False,0,False,False,94.0,28,False,,100.0,True

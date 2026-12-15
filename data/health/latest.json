@@ -1,10 +1,11 @@
 {
  "date": "2026-12-15",
  "slots": [
-  "am"
+  "am",
+  "pm"
  ],
- "checked_at": "2026-12-15T00:09:28+0800",
- "slot": "am",
+ "checked_at": "2026-12-15T13:31:13+0800",
+ "slot": "pm",
  "trading_day": "2026-12-14",
  "source": "origin/main",
  "calendar": "twse",
@@ -68,28 +69,32 @@
   },
   {
    "name": "美股隔夜（費半）",
-   "have": "2026-12-11",
+   "have": "2026-12-14",
    "want": "2026-12-14",
-   "ok": false,
+   "ok": true,
    "fix": "us"
   },
   {
    "name": "風險燈（大環境）",
-   "have": "2026-12-11",
+   "have": "2026-12-14",
    "want": "2026-12-14",
-   "ok": false,
+   "ok": true,
    "fix": "us"
+  },
+  {
+   "name": "盤中監控（今天）",
+   "have": "2026-12-15 13:23",
+   "want": "2026-12-15 13:00 後",
+   "ok": true,
+   "fix": null
   }
  ],
- "bad": [
-  "美股隔夜（費半）",
-  "風險燈（大環境）"
- ],
+ "bad": [],
  "failed_runs": [],
- "dispatched": [
+ "dispatched": [],
+ "dispatched_am": [
   "us"
  ],
- "dispatched_am": [],
  "cron": [
   "盤中監控今天 08:40 沒叫到（由 GitHub 備援排程 00:09 啟動）"
  ],
