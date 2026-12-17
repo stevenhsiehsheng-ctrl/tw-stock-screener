@@ -6,88 +6,88 @@
  "r2": true,
  "dd52": -26.0,
  "r1": true,
- "dev200": -12.46,
- "dev200_pct20y": 6.9,
+ "dev200": -12.47,
+ "dev200_pct20y": 7.0,
  "dev200_pct_all": 10.6,
  "dev200_since": "1998-04-30",
  "r3": true,
- "sox_date": "2026-12-14",
- "sox_dev200": -19.22,
+ "sox_date": "2026-12-16",
+ "sox_dev200": -14.91,
  "last_dates": {
   "0050.TW": "2026-12-16",
-  "CL=F": "2026-12-15",
-  "DX-Y.NYB": "2026-12-14",
-  "HG=F": "2026-12-15",
-  "TWD=X": "2026-12-15",
-  "^GSPC": "2026-12-14",
-  "^IRX": "2026-12-14",
-  "^SOX": "2026-12-14",
-  "^TNX": "2026-12-14",
+  "CL=F": "2026-12-16",
+  "DX-Y.NYB": "2026-12-16",
+  "HG=F": "2026-12-16",
+  "TWD=X": "2026-12-16",
+  "^GSPC": "2026-12-15",
+  "^IRX": "2026-12-16",
+  "^SOX": "2026-12-16",
+  "^TNX": "2026-12-16",
   "^TWII": "2026-12-16",
-  "^VIX": "2026-12-14"
+  "^VIX": "2026-12-16"
  },
  "sources": {
   "^TWII": {
-   "source": "yahoo",
-   "yahoo_last": "2026-12-16",
-   "carried_days": 0
+   "source": "carried",
+   "yahoo_last": "2026-12-15",
+   "carried_days": 1
   },
   "0050.TW": {
-   "source": "yahoo",
-   "yahoo_last": "2026-12-16",
-   "carried_days": 0
+   "source": "carried",
+   "yahoo_last": "2026-12-15",
+   "carried_days": 1
   },
   "^SOX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-14",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   },
   "^GSPC": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-14",
+   "yahoo_last": "2026-12-15",
    "carried_days": 0
   },
   "^VIX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-14",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   },
   "^TNX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-14",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   },
   "^IRX": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-14",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   },
   "DX-Y.NYB": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-14",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   },
   "TWD=X": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-15",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   },
   "HG=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-15",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   },
   "CL=F": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-15",
+   "yahoo_last": "2026-12-16",
    "carried_days": 0
   }
  },
  "stale": [
   {
-   "sym": "DX-Y.NYB",
-   "last": "2026-12-14",
-   "ref": "2026-12-15",
+   "sym": "^GSPC",
+   "last": "2026-12-15",
+   "ref": "2026-12-16",
    "lag": 1,
    "reason": "behind"
   }
