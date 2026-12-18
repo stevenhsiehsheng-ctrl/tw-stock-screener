@@ -1003,6 +1003,7 @@ code,name,market,industry
 4562,穎漢,TWSE,電機機械
 4563,百德,TPEX,電機機械
 4564,元翎,TWSE,電機機械
+4565,宏偉,TPEX,
 4566,時碩工業,TWSE,電機機械
 4568,科際精密,TPEX,電機機械
 4569,六方科-KY,TWSE,汽車工業
@@ -1760,6 +1761,7 @@ code,name,market,industry
 7794,宏碁智新,TPEX,
 7795,長廣,TWSE,電子零組件業
 7799,禾榮科,TWSE,生技醫療業
+7801,華芸科技,TPEX,
 7803,雲象科技-創,TWSE,
 7805,威聯通,TPEX,數位雲端
 7806,精華生醫,TPEX,
@@ -1779,12 +1781,16 @@ code,name,market,industry
 7835,永悅健康-創,TWSE,
 7839,達人網,TPEX,
 7842,天能綠電,TPEX,
+7843,英柏得,TWSE,
 7848,騏億鑫,TPEX,
 7855,和運租車,TWSE,
 7856,漢測,TPEX,
+7861,貝爾威勒,TWSE,
 7867,特力屋,TWSE,
 7869,宏于電機,TPEX,
+7872,登豐,TPEX,
 7889,騰勢,TPEX,
+7901,大大寬頻,TWSE,
 8011,台通,TWSE,通信網路業
 8016,矽創,TWSE,半導體業
 8021,尖點,TWSE,其他電子業
