@@ -95,3 +95,4 @@
 {"checked_at": "2026-12-17T13:31:14+0800", "slot": "pm", "trading_day": "2026-12-16", "bad": ["13:12 鎖漲停家數"], "dispatched": [], "cron": [], "repo_mb": 661.0, "failed_runs": []}
 {"checked_at": "2026-12-18T08:40:38+0800", "slot": "am", "trading_day": "2026-12-17", "bad": ["美股隔夜（費半）", "風險燈（大環境）"], "dispatched": ["us"], "cron": [], "repo_mb": 704.5, "failed_runs": []}
 {"checked_at": "2026-12-18T13:31:51+0800", "slot": "pm", "trading_day": "2026-12-17", "bad": [], "dispatched": [], "cron": [], "repo_mb": 704.5, "failed_runs": []}
+{"checked_at": "2026-12-21T08:41:07+0800", "slot": "am", "trading_day": "2026-12-18", "bad": [], "dispatched": [], "cron": [], "repo_mb": 693.2, "failed_runs": []}
