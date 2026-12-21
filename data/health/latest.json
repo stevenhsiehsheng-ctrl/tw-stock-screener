@@ -1,10 +1,11 @@
 {
  "date": "2026-12-21",
  "slots": [
-  "am"
+  "am",
+  "pm"
  ],
- "checked_at": "2026-12-21T08:41:07+0800",
- "slot": "am",
+ "checked_at": "2026-12-21T13:35:10+0800",
+ "slot": "pm",
  "trading_day": "2026-12-18",
  "source": "origin/main",
  "calendar": "twse",
@@ -79,6 +80,13 @@
    "want": "2026-12-18",
    "ok": true,
    "fix": "us"
+  },
+  {
+   "name": "盤中監控（今天）",
+   "have": "2026-12-21 13:22",
+   "want": "2026-12-21 13:00 後",
+   "ok": true,
+   "fix": null
   }
  ],
  "bad": [],
