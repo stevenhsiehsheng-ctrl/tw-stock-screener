@@ -19,7 +19,7 @@
   "DX-Y.NYB": "2026-12-22",
   "HG=F": "2026-12-22",
   "TWD=X": "2026-12-22",
-  "^GSPC": "2026-12-21",
+  "^GSPC": "2026-12-22",
   "^IRX": "2026-12-22",
   "^SOX": "2026-12-22",
   "^TNX": "2026-12-22",
@@ -44,7 +44,7 @@
   },
   "^GSPC": {
    "source": "yahoo",
-   "yahoo_last": "2026-12-21",
+   "yahoo_last": "2026-12-22",
    "carried_days": 0
   },
   "^VIX": {
@@ -83,15 +83,7 @@
    "carried_days": 0
   }
  },
- "stale": [
-  {
-   "sym": "^GSPC",
-   "last": "2026-12-21",
-   "ref": "2026-12-22",
-   "lag": 1,
-   "reason": "behind"
-  }
- ],
+ "stale": [],
  "stale_core": [],
  "changed": false,
  "prev_light": "red"
