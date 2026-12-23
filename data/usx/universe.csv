@@ -39,7 +39,6 @@ APH,Amphenol,,Information Technology,Electronic Components,SP500
 APO,Apollo Global Management,,Financials,Asset Management & Custody Banks,SP500
 APP,AppLovin,AppLovin,Communication Services,Advertising,SP500
 APTV,Aptiv,,Consumer Discretionary,Automotive Parts & Equipment,SP500
-ARE,Alexandria Real Estate Equities,,Real Estate,Office REITs,SP500
 ARES,Ares Management,,Financials,Asset Management & Custody Banks,SP500
 ARKK,ARK 創新 ETF,ARK 創新 ETF,ETF,,ETF
 ARM,安謀,安謀,,,ADR
@@ -297,6 +296,7 @@ LIN,Linde plc,,Materials,Industrial Gases,SP500
 LITE,Lumentum,,Information Technology,Communications Equipment,SP500
 LLY,Lilly (Eli),禮來,Health Care,Pharmaceuticals,SP500
 LMT,Lockheed Martin,,Industrials,Aerospace & Defense,SP500
+LNG,Cheniere Energy,,Energy,Oil & Gas Storage & Transportation,SP500
 LNT,Alliant Energy,,Utilities,Electric Utilities,SP500
 LOW,Lowe's,,Consumer Discretionary,Home Improvement Retail,SP500
 LRCX,Lam Research,科林研發,Information Technology,Semiconductor Materials & Equipment,SP500
@@ -323,7 +323,6 @@ MLM,Martin Marietta Materials,,Materials,Construction Materials,SP500
 MMM,3M,,Industrials,Industrial Conglomerates,SP500
 MNST,Monster Beverage,,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,SP500
 MO,Altria,,Consumer Staples,Tobacco,SP500
-MOS,Mosaic Company (The),,Materials,Fertilizers & Agricultural Chemicals,SP500
 MPC,Marathon Petroleum,,Energy,Oil & Gas Refining & Marketing,SP500
 MPWR,Monolithic Power Systems,,Information Technology,Semiconductors,SP500
 MRK,Merck & Co.,默克,Health Care,Pharmaceuticals,SP500
@@ -411,6 +410,7 @@ RJF,Raymond James Financial,,Financials,Investment Banking & Brokerage,SP500
 RKT,Rocket Companies,,Financials,Commercial & Residential Mortgage Finance,SP500
 RL,Ralph Lauren Corporation,,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",SP500
 RMD,ResMed,,Health Care,Health Care Equipment,SP500
+ROIV,Roivant Sciences,,Health Care,Biotechnology,SP500
 ROK,Rockwell Automation,,Industrials,Electrical Components & Equipment,SP500
 ROL,"Rollins, Inc.",,Industrials,Environmental & Facilities Services,SP500
 ROP,Roper Technologies,,Information Technology,Electronic Equipment & Instruments,SP500
