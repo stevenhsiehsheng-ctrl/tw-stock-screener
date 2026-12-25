@@ -1,10 +1,11 @@
 {
  "date": "2026-12-25",
  "slots": [
-  "am"
+  "am",
+  "pm"
  ],
- "checked_at": "2026-12-25T08:40:38+0800",
- "slot": "am",
+ "checked_at": "2026-12-25T15:01:27+0800",
+ "slot": "pm",
  "trading_day": "2026-12-24",
  "source": "origin/main",
  "calendar": "twse",
@@ -68,28 +69,25 @@
   },
   {
    "name": "美股隔夜（費半）",
-   "have": "2026-12-23",
+   "have": "2026-12-24",
    "want": "2026-12-24",
-   "ok": false,
+   "ok": true,
    "fix": "us"
   },
   {
    "name": "風險燈（大環境）",
-   "have": "2026-12-23",
+   "have": "2026-12-24",
    "want": "2026-12-24",
-   "ok": false,
+   "ok": true,
    "fix": "us"
   }
  ],
- "bad": [
-  "美股隔夜（費半）",
-  "風險燈（大環境）"
- ],
+ "bad": [],
  "failed_runs": [],
- "dispatched": [
+ "dispatched": [],
+ "dispatched_am": [
   "us"
  ],
- "dispatched_am": [],
  "cron": [],
  "repo_mb": 709.2,
  "told": []
