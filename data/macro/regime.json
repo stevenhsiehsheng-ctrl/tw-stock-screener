@@ -33,9 +33,9 @@
    "carried_days": 0
   },
   "0050.TW": {
-   "source": "carried",
-   "yahoo_last": "2026-12-23",
-   "carried_days": 1
+   "source": "yahoo",
+   "yahoo_last": "2026-12-24",
+   "carried_days": 0
   },
   "^SOX": {
    "source": "yahoo",
