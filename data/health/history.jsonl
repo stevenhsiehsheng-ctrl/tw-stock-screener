@@ -106,3 +106,4 @@
 {"checked_at": "2026-12-25T08:40:38+0800", "slot": "am", "trading_day": "2026-12-24", "bad": ["美股隔夜（費半）", "風險燈（大環境）"], "dispatched": ["us"], "cron": [], "repo_mb": 709.2, "failed_runs": []}
 {"checked_at": "2026-12-25T15:01:27+0800", "slot": "pm", "trading_day": "2026-12-24", "bad": [], "dispatched": [], "cron": [], "repo_mb": 709.2, "failed_runs": []}
 {"checked_at": "2026-12-28T08:40:44+0800", "slot": "am", "trading_day": "2026-12-24", "bad": [], "dispatched": [], "cron": [], "repo_mb": 713.5, "failed_runs": []}
+{"checked_at": "2026-12-28T13:31:17+0800", "slot": "pm", "trading_day": "2026-12-24", "bad": [], "dispatched": [], "cron": [], "repo_mb": 713.5, "failed_runs": []}
