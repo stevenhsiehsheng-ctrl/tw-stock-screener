@@ -1,11 +1,10 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "slots": [
-  "am",
-  "pm"
+  "am"
  ],
- "checked_at": "2026-12-25T15:01:27+0800",
- "slot": "pm",
+ "checked_at": "2026-12-28T08:40:44+0800",
+ "slot": "am",
  "trading_day": "2026-12-24",
  "source": "origin/main",
  "calendar": "twse",
@@ -85,10 +84,8 @@
  "bad": [],
  "failed_runs": [],
  "dispatched": [],
- "dispatched_am": [
-  "us"
- ],
+ "dispatched_am": [],
  "cron": [],
- "repo_mb": 709.2,
+ "repo_mb": 713.5,
  "told": []
 }
