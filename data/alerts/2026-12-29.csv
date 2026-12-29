@@ -1,0 +1,9 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-29,2033,佳大,鋼鐵工業,TWSE,09:35,84.45,85.9,9.99,2465.0,4.2,4.5,False,1,True,True,99.0,16,True,09:44,28.0,True
+2026-12-29,4108,懷特,生技醫療業,TWSE,09:35,12.85,12.62,3.02,3193.0,5.8,6.2,False,1,False,False,87.0,2,False,,42.0,False
+2026-12-29,8937,合騏*,其他業,TPEX,09:39,32.5,33.85,9.9,1274.0,2.9,3.1,False,0,True,False,90.0,14,True,13:08,1460.0,True
+2026-12-29,4540,全球傳動,電機機械,TWSE,09:44,77.75,75.1,4.45,40418.0,1.7,1.8,False,1,False,False,93.0,13,False,,18.0,False
+2026-12-29,6733,博晟生醫,生技醫療業,TPEX,09:44,29.3,29.3,9.94,994.0,8.1,8.6,False,1,True,False,,2,True,09:44,-5.0,False
+2026-12-29,3259,鑫創,半導體業,TPEX,09:52,14.65,12.7,-4.87,541.0,4.1,4.3,False,3,False,False,,28,False,,-48.0,False
+2026-12-29,4744,皇將,生技醫療業,TPEX,12:44,34.75,34.4,2.08,2373.0,3.4,3.6,False,2,False,False,94.0,2,False,,77.0,False
+2026-12-29,5007,三星,鋼鐵工業,TWSE,13:00,58.5,56.2,0.18,792.0,30.6,32.5,False,2,False,False,,16,False,,9.0,False
