@@ -1,0 +1,14 @@
+date,code,name,industry,market,first_time,first_price,last_price,last_chg,vol_lots,vol_x,proj_x,watch,peers,still_hit,tpl,rs,group_rank,locked,lock_since,rev_yoy,official
+2026-12-30,6146,耕興,其他電子業,TPEX,09:30,230.0,236.0,6.55,2888.0,7.9,8.5,False,1,True,False,92.0,12,False,,9.0,False
+2026-12-30,6902,GOGOLOOK,數位雲端,TWSE,09:30,177.0,177.0,9.94,2338.0,1.2,1.3,False,1,False,False,85.0,1,True,09:01,15.0,False
+2026-12-30,2480,敦陽科,資訊服務業,TWSE,09:30,226.75,232.5,9.93,4546.0,2.9,3.1,True,4,True,True,95.0,15,True,10:17,41.0,False
+2026-12-30,4160,訊聯基因,生技醫療業,TPEX,09:40,42.8,42.8,9.88,593.0,1.8,2.0,False,4,False,False,,2,True,11:33,17.0,False
+2026-12-30,5353,台林,通信網路業,TPEX,09:40,40.7,40.7,10.0,12763.0,2.2,2.4,False,2,False,False,94.0,3,True,13:19,37.0,False
+2026-12-30,6416,瑞祺電通,通信網路業,TWSE,09:40,220.75,223.0,6.95,23876.0,1.6,1.7,False,2,False,True,98.0,3,False,,62.0,False
+2026-12-30,6541,泰福-KY,生技醫療業,TWSE,09:40,40.3,40.3,9.96,5517.0,17.2,18.4,False,3,True,False,88.0,2,True,09:57,-57.0,False
+2026-12-30,6811,宏碁資訊,數位雲端,TPEX,09:47,309.25,316.0,7.48,5738.0,2.3,2.5,False,1,False,True,94.0,1,False,,62.0,False
+2026-12-30,5489,彩富,其他電子業,TPEX,10:08,53.6,53.6,9.84,1187.0,3.3,3.5,False,1,True,False,82.0,12,True,12:59,32.0,False
+2026-12-30,6743,安普新,其他電子業,TWSE,10:12,38.12,36.5,1.39,3851.0,4.2,4.5,False,2,False,True,93.0,12,False,,97.0,False
+2026-12-30,6486,互動,通信網路業,TPEX,10:59,86.6,88.3,5.37,1203.0,12.6,13.5,False,1,True,False,,3,False,,-28.0,False
+2026-12-30,4953,緯致,資訊服務業,TPEX,11:49,131.5,134.0,9.84,5228.0,6.9,7.4,False,4,True,False,83.0,15,True,13:19,18.0,False
+2026-12-30,4744,皇將,生技醫療業,TPEX,13:19,36.2,36.2,4.78,3060.0,3.2,3.4,False,3,True,False,94.0,2,False,,77.0,False
