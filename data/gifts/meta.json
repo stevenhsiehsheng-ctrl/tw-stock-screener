@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 10:49",
+ "updated": "2027-01-01 10:48",
  "year": 2026,
- "rows": 795,
+ "rows": 786,
  "histock": 781,
- "gooddie": 783,
- "agents": 2008,
- "with_proxy": 783,
- "with_region": 750
+ "gooddie": 5,
+ "agents": 2007,
+ "with_proxy": 5,
+ "with_region": 752
 }
